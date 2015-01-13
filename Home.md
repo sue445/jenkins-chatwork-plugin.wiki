@@ -1,0 +1,18 @@
+# Links
+* https://wiki.jenkins-ci.org/display/JENKINS/ChatWork+Plugin
+* https://wiki.jenkins-ci.org/display/JA/Hosting+plugins
+
+# Commands
+## Release
+```bash
+mvn release:prepare release:perform
+```
+
+If failed
+
+```bash
+mvn org.apache.maven.plugins:maven-release-plugin:2.5:prepare 
+mvn org.apache.maven.plugins:maven-release-plugin:2.5:perform 
+```
+
+cf. https://groups.google.com/forum/#!topic/jenkinsci-ja/kbhtt_pHHSg
