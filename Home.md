@@ -1,6 +1,7 @@
 # Links
 * https://wiki.jenkins-ci.org/display/JENKINS/ChatWork+Plugin
 * https://wiki.jenkins-ci.org/display/JA/Hosting+plugins
+* http://repo.jenkins-ci.org/releases/org/jenkins-ci/plugins/chatwork/
 
 # Commands
 ## Release
