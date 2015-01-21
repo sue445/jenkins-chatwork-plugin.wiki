@@ -14,8 +14,7 @@ mvn release:prepare release:perform
 If failed
 
 ```bash
-mvn org.apache.maven.plugins:maven-release-plugin:2.5:prepare 
-mvn org.apache.maven.plugins:maven-release-plugin:2.5:perform 
+mvn org.apache.maven.plugins:maven-release-plugin:2.5:prepare org.apache.maven.plugins:maven-release-plugin:2.5:perform 
 ```
 
 cf. https://groups.google.com/forum/#!topic/jenkinsci-ja/kbhtt_pHHSg
