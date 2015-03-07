@@ -4,6 +4,7 @@
 * Maven
   * http://repo.jenkins-ci.org/releases/org/jenkins-ci/plugins/chatwork/
   * http://maven.jenkins-ci.org/content/repositories/releases/org/jenkins-ci/plugins/chatwork/
+* https://updates.jenkins-ci.org/current/update-center.json
 
 # Commands
 ## Release
